@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Personal Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            line-height:1.6;
+        }
+
+        /* Header */
+        header{
+            background:#222;
+            color:white;
+            padding:20px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h1{
+            font-size:28px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#00bcd4;
+        }
+
+        /* Hero Section */
+        .hero{
+            background:#444;
+            color:white;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:60px 50px;
+            flex-wrap:wrap;
+        }
+
+        .hero-text{
+            max-width:500px;
+        }
+
+        .hero-text h2{
+            font-size:40px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 20px;
+            background:#2196f3;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .hero img{
+            width:350px;
+            border-radius:10px;
+        }
+
+        /* About Section */
+        .about{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:40px;
+            padding:60px 50px;
+            flex-wrap:wrap;
+        }
+
+        .about img{
+            width:300px;
+            border-radius:10px;
+        }
+
+        .about-text{
+            max-width:600px;
+        }
+
+        .about-text h2{
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        /* Skills */
+        .skills{
+            background:#f4f4f4;
+            padding:60px 50px;
+            text-align:center;
+        }
+
+        .skills h2{
+            margin-bottom:30px;
+        }
+
+        .skill-list{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .skill{
+            background:white;
+            padding:15px 25px;
+            border-radius:5px;
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        /* Projects */
+        .projects{
+            padding:60px 50px;
+            text-align:center;
+        }
+
+        .projects h2{
+            margin-bottom:30px;
+        }
+
+        .project-container{
+            display:flex;
+            gap:20px;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+
+        .project-card{
+            width:300px;
+            border:1px solid #ddd;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .project-card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .project-content{
+            padding:20px;
+        }
+
+        /* Resume */
+        .resume{
+            background:#f4f4f4;
+            text-align:center;
+            padding:60px 50px;
+        }
+
+        /* Contact */
+        .contact{
+            padding:60px 50px;
+            text-align:center;
+        }
+
+        .contact p{
+            margin:10px 0;
+        }
+
+        /* Footer */
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            header{
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:15px;
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .hero{
+                text-align:center;
+            }
+
+            .hero img{
+                margin-top:20px;
+                width:250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>SAAI SREE S</h2>
+
+            <p>
+                Hi, I am a Professional Developer and ICT Degree holder.
+                I have experience in web development and software design.
+            </p>
+
+            <a href="#" class="btn">Hire Me</a>
+        </div>
+
+        <img src="image.png" alt="Profile Image">
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <img src="image.png" alt="About Image">
+
+        <div class="about-text">
+            <h2>ABOUT ME</h2>
+
+            <p>
+                I am a passionate web developer with strong knowledge in
+                HTML, CSS, JavaScript, and Python. I enjoy creating
+                responsive and user-friendly websites.
+            </p>
+
+            <br>
+
+            <p>
+                Software developers use programming languages and tools
+                to build websites, applications, and software solutions.
+            </p>
+
+            <br>
+
+            <a href="resume.pdf" class="btn" download>
+                Download Resume
+            </a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+
+        <h2>MY SKILLS</h2>
+
+        <div class="skill-list">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">React</div>
+            <div class="skill">SQL</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+
+        <h2>MY PROJECTS</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <img src="image.png" alt="Project 1">
+
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website
+                        designed using HTML and CSS.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="image.png" alt="Project 2">
+
+                <div class="project-content">
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        A web application to manage student
+                        details and records efficiently.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="image.png" alt="Project 3">
+
+                <div class="project-content">
+                    <h3>E-Commerce Website</h3>
+
+                    <p>
+                        An online shopping website with
+                        product listing and cart features.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume" id="resume">
+
+        <h2>RESUME</h2>
+
+        <p>Click below to download my resume.</p>
+
+        <br>
+
+        <a href="resume.pdf" class="btn" download>
+            Download Resume
+        </a>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>CONTACT ME</h2>
+
+        <p>Email: example@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Location: Tamil Nadu, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 My Portfolio | All Rights Reserved
+        </p>
+    </footer>
+
+</body>
+</html>
